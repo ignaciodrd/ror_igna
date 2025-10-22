@@ -1,0 +1,6 @@
+<h1>¡Bienvenido a mi futuro blog!</h1>
+<p>Estos son mis artículos:</p>
+<hr> <% @articles.each do |articulo| %>
+<h2><%= articulo.title %></h2>
+<h3><%= articulo.body %></h3>
+  <hr> <% end %>
